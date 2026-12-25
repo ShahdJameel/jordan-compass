@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الفريق والمقترحات | بوصلة الأردن</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">بوصلة الأردن</a>
+      <nav aria-label="التنقل الرئيسي">
+        <ul class="nav-list">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="destinations.html">الوجهات</a></li>
+          <li><a href="planner.html">المخطط</a></li>
+          <li><a href="gallery.html">المعرض</a></li>
+          <li><a href="faq.html">الأسئلة</a></li>
+          <li><a href="about.html">الأثر والإحصائيات</a></li>
+          <li><a class="active" href="team.html">الفريق والمقترحات</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+ 
+  <main class="section container">
+    <h1 class="section-title">فريق العمل والمساهمات</h1>
+ 
+    <div class="grid-3" style="margin-bottom:2rem;">
+      <article class="card region-north">
+        <span class="badge">قائدة الفريق</span>
+        <h3>شهد</h3>
+        <ul><li>تنسيق GitHub والدمج</li><li>الرئيسية وصفحة الفريق</li></ul>
+      </article>
+      <article class="card region-central">
+        <span class="badge">الواجهات والفلترة</span>
+        <h3>العضوة 2</h3>
+        <ul><li>الوجهات والفلترة المزدوجة</li><li>معرض الصور</li></ul>
+      </article>
+      <article class="card region-south">
+        <span class="badge">التفاعلية والأثر</span>
+        <h3>العضوة 3</h3>
+        <ul><li>مخطط الرحلات</li><li>الإحصائيات والأسئلة</li></ul>
+      </article>
+    </div>
+ 
+    <h2 class="section-title">سجل التطوير (Changelog)</h2>
+    <div class="table-wrap" style="margin-bottom:2rem;">
+      <table>
+        <thead>
+          <tr><th>المرحلة</th><th>الإنجاز</th><th>المسؤولة</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>v0.1</td><td>تثبيت الهوية اللونية وملف style.css</td><td>شهد</td></tr>
+          <tr><td>v0.2</td><td>بناء الوجهات والمعرض والفلترة</td><td>العضوة 2</td></tr>
+          <tr><td>v0.3</td><td>تفعيل المخطط والإحصائيات والأسئلة</td><td>العضوة 3</td></tr>
+        </tbody>
+      </table>
+    </div>
+ 
+    <h2 class="section-title">نموذج مقترحات تجريبي</h2>
+    <form id="proposal-form" class="card">
+      <div class="form-grid">
+        <div class="field">
+          <label for="nickname">الاسم المستعار أو الأول</label>
+          <input id="nickname" name="nickname" type="text" required>
+        </div>
+        <div class="field">
+          <label for="topic">نوع المقترح</label>
+          <select id="topic" name="topic">
+            <option value="اقتراح وجهة">اقتراح وجهة</option>
+            <option value="ملاحظة تصميم">ملاحظة تصميم</option>
+            <option value="دعم مبادرة ترميم">دعم مبادرة ترميم</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="message">الرسالة</label>
+        <textarea id="message" name="message" rows="3" required></textarea>
+      </div>
+      <button class="btn" type="submit">إرسال المقترح</button>
+      <p id="proposal-status" style="margin-top:.75rem;font-weight:700;color:var(--brand-blue);"></p>
+    </form>
+  </main>
+ 
+  <footer class="site-footer">
+    <div class="container footer-grid"><p>بوصلة الأردن — بدون أرقام هواتف أو بيانات حساسة</p></div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
