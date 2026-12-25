@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الوجهات | بوصلة الأردن</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">بوصلة الأردن</a>
+      <nav aria-label="التنقل الرئيسي">
+        <ul class="nav-list">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a class="active" href="destinations.html">الوجهات</a></li>
+          <li><a href="planner.html">المخطط</a></li>
+          <li><a href="gallery.html">المعرض</a></li>
+          <li><a href="faq.html">الأسئلة</a></li>
+          <li><a href="about.html">الأثر والإحصائيات</a></li>
+          <li><a href="team.html">الفريق والمقترحات</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+ 
+  <main class="section container">
+    <h1 class="section-title">الوجهات حسب الإقليم ونوع السياحة</h1>
+    <p class="section-sub">استخدمي الفلترين معاً لتخصيص النتائج.</p>
+ 
+    <div class="filters">
+      <button class="filter-btn active" data-filter-region="all">كل الأقاليم</button>
+      <button class="filter-btn" data-filter-region="north">الشمال</button>
+      <button class="filter-btn" data-filter-region="central">الوسط</button>
+      <button class="filter-btn" data-filter-region="south">الجنوب</button>
+    </div>
+ 
+    <div class="filters">
+      <button class="filter-btn active" data-filter-type="all">كل الأنواع</button>
+      <button class="filter-btn" data-filter-type="nature">طبيعة</button>
+      <button class="filter-btn" data-filter-type="heritage">آثار وتراث</button>
+      <button class="filter-btn" data-filter-type="desert">صحراء ومغامرات</button>
+      <button class="filter-btn" data-filter-type="wellness">استجمام</button>
+      <button class="filter-btn" data-filter-type="sea">بحرية</button>
+    </div>
+ 
+    <div class="grid-3">
+      <article class="card region-north" data-region="north" data-type="nature,heritage">
+        <img src="assets/images/ajloun.jpg" alt="عجلون">
+        <span class="badge">الشمال • طبيعة وتراث</span>
+        <h3>عجلون وجرش</h3>
+        <ul><li>محميات وغابات</li><li>مدرجات رومانية</li></ul>
+      </article>
+ 
+      <article class="card region-central" data-region="central" data-type="heritage,wellness">
+        <img src="assets/images/amman-madaba.jpg" alt="عمّان ومادبا">
+        <span class="badge">الوسط • ثقافة واستجمام</span>
+        <h3>عمّان، مادبا والبحر الميت</h3>
+        <ul><li>أسواق تاريخية</li><li>سياحة علاجية</li></ul>
+      </article>
+ 
+      <article class="card region-south" data-region="south" data-type="heritage,desert,sea">
+        <img src="assets/images/petra-rum.jpg" alt="البتراء ووادي رم">
+        <span class="badge">الجنوب • آثار وصحراء وبحر</span>
+        <h3>البتراء، وادي رم والعقبة</h3>
+        <ul><li>المدينة الوردية</li><li>تخييم وغوص</li></ul>
+      </article>
+    </div>
+  </main>
+ 
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>بوصلة الأردن — دليل الوجهات</p>
+      <a class="btn" href="planner.html">خطط رحلتك</a>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
