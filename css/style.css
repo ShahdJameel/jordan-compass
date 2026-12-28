@@ -193,4 +193,12 @@ dl.faq-list dd { margin: 0.35rem 0 0; padding-inline-start: 1rem; border-inline-
     grid-template-columns: 1fr;
   }
 }
+.badge-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
  
+.badge-icon svg {
+  flex-shrink: 0;
+} 
