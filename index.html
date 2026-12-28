@@ -42,26 +42,36 @@
     <section class="section container">
       <h2 class="section-title">الأقاليم الثلاثة</h2>
       <p class="section-sub">ألوان مميزة لكل إقليم مع هوية زرقاء موحدة للموقع.</p>
-      <div class="grid-3">
-        <article class="card region-north">
-          <span class="badge">إقليم الشمال</span>
-          <h3>غابات وتراث</h3>
-          <p>إربد، جرش، عجلون، والمفرق.</p>
-          <a class="btn btn-outline" href="destinations.html?region=north">عرض الشمال</a>
-        </article>
-        <article class="card region-central">
-          <span class="badge">إقليم الوسط</span>
-          <h3>العاصمة والبحر الميت</h3>
-          <p>عمّان، البلقاء، مادبا، والزرقاء.</p>
-          <a class="btn btn-outline" href="destinations.html?region=central">عرض الوسط</a>
-        </article>
-        <article class="card region-south">
-          <span class="badge">إقليم الجنوب</span>
-          <h3>المدينة الوردية والصحراء</h3>
-          <p>الكرك، الطفيلة، معان، والعقبة.</p>
-          <a class="btn btn-outline" href="destinations.html?region=south">عرض الجنوب</a>
-        </article>
-      </div>
+      <div class="regions-layout">
+  <div class="regions-map-wrap">
+    <div class="map-labels" aria-label="أسماء الأقاليم على الخريطة">
+      <span class="map-label map-label-north">الشمال</span>
+      <span class="map-label map-label-central">الوسط</span>
+      <span class="map-label map-label-south">الجنوب</span>
+    </div>
+    <img src="assets/images/jordan-map.png" alt="خريطة الأردن السياحية المقسمة إلى ثلاثة أقاليم">
+  </div>
+ 
+  <div class="regions-cards">
+    <article class="card region-north">
+      <span class="badge">إقليم الشمال</span>
+      <h3>غابات وتراث</h3>
+      <p>إربد، جرش، عجلون، والمفرق.</p>
+      <a class="btn btn-outline" href="destinations.html?region=north">عرض الشمال</a>
+    </article>
+    <article class="card region-central">
+      <span class="badge">إقليم الوسط</span>
+      <h3>العاصمة والبحر الميت</h3>
+      <p>عمّان، البلقاء، مادبا، والزرقاء.</p>
+      <a class="btn btn-outline" href="destinations.html?region=central">عرض الوسط</a>
+    </article>
+    <article class="card region-south">
+      <span class="badge">إقليم الجنوب</span>
+      <h3>المدينة الوردية والصحراء</h3>
+      <p>الكرك، الطفيلة، معان، والعقبة.</p>
+      <a class="btn btn-outline" href="destinations.html?region=south">عرض الجنوب</a>
+    </article>
+  </div>
     </section>
  
     <section class="section container">
@@ -73,6 +83,7 @@
         <a class="bento-item" href="destinations.html?type=wellness"><img src="assets/images/dead-sea.jpg" alt="البحر الميت"><span>البحر الميت</span></a>
         <a class="bento-item wide" href="destinations.html?type=sea"><img src="assets/images/aqaba.jpg" alt="العقبة"><span>خليج العقبة</span></a>
       </div>
+    </div>
     </section>
   </main>
  
