@@ -141,3 +141,56 @@ dl.faq-list dd { margin: 0.35rem 0 0; padding-inline-start: 1rem; border-inline-
 @media (max-width: 820px) {
   .bento-grid { grid-template-columns: repeat(2, 1fr); }
 }
+..regions-layout {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+ 
+.regions-map-wrap {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ 
+.regions-map-wrap img {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  object-fit: contain;
+}
+ 
+.map-labels {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+ 
+.map-label {
+  position: absolute;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+}
+ 
+.map-label-north { top: 20%; inset-inline-end: 24%; background: #2D6A4F; }
+.map-label-central { top: 47%; inset-inline-start: 24%; background: #64748B; }
+.map-label-south { bottom: 22%; inset-inline-start: 22%; background: #C96F53; }
+ 
+.regions-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+ 
+@media (max-width: 860px) {
+  .regions-layout {
+    grid-template-columns: 1fr;
+  }
+}
+ 
