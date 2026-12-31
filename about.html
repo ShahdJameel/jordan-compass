@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>الأثر والإحصائيات | بوصلة الأردن</title>
-  <link rel="stylesheet" href="css/style.css">
+  <title>نبض الأردن: الأثر والإحصائيات | بوصلة الأردن</title>
+  <link rel="stylesheet" href="Webprojectstule.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="index.html">بوصلة الأردن</a>
+      <a class="brand" href="indexWebp.html">بوصلة الأردن</a>
       <nav aria-label="التنقل الرئيسي">
         <ul class="nav-list">
-          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="indexWebp.html">الرئيسية</a></li>
           <li><a href="destinations.html">الوجهات</a></li>
           <li><a href="planner.html">المخطط</a></li>
           <li><a href="gallery.html">المعرض</a></li>
@@ -23,54 +23,132 @@
       </nav>
     </div>
   </header>
- 
+
   <main class="section container">
-    <h1 class="section-title">الإحصائيات والمبادرات السياحية</h1>
- 
-    <div class="grid-3" style="margin-bottom:2rem;">
-      <div class="card"><strong>12 محافظة</strong><p>تغطية شاملة للأقاليم الثلاثة.</p></div>
-      <div class="card"><strong>3 أقاليم</strong><p>تصنيف لوني واضح لتسهيل التنقل.</p></div>
-      <div class="card"><strong>مبادرتان وطنيتان</strong><p>جواز السفر السياحي ومسار النقل الموحد.</p></div>
+    <div style="text-align:center; margin-bottom:2.5rem;">
+      <h1 class="section-title" style="margin-bottom:0.5rem;">نبض الأردن: الأثر والإحصائيات</h1>
+      <p style="font-size:1.05rem; opacity:0.85;">نافذتك إلى أثر السياحة، مقارنة الأقاليم، والمبادرات الوطنية لإحياء السياحة الأردنية</p>
     </div>
- 
-    <h2 class="section-title">مقارنة الأقاليم</h2>
-    <div class="table-wrap" style="margin-bottom:2rem;">
+
+    <h2 class="section-title">أبرز الأرقام</h2>
+    <div class="grid-3" style="margin-bottom:2.5rem;">
+      <!-- 12 محافظة: أيقونة خريطة وموقع -->
+      <div class="card" style="display:flex; align-items:flex-start; gap:0.85rem;">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0; color:var(--brand-blue);">
+          <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon>
+          <line x1="9" y1="3" x2="9" y2="18"></line>
+          <line x1="15" y1="6" x2="15" y2="21"></line>
+        </svg>
+        <div>
+          <strong style="font-size:1.15rem;">12 محافظة</strong>
+          <p style="margin-top:0.3rem;">تغطية شاملة للأقاليم ومحافظات المملكة.</p>
+        </div>
+      </div>
+
+      <!-- 3 أقاليم سياحية: البوصلة اللي عجبتنا -->
+      <div class="card" style="display:flex; align-items:flex-start; gap:0.85rem;">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true" style="flex-shrink:0; color:var(--north);">
+          <circle cx="18" cy="18" r="13" stroke="currentColor" stroke-width="2"/>
+          <polygon points="18,8 21,18 18,28 15,18" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="18" cy="18" r="2" fill="currentColor"/>
+        </svg>
+        <div>
+          <strong style="font-size:1.15rem;">3 أقاليم سياحية</strong>
+          <p style="margin-top:0.3rem;">الشمال، الوسط والجنوب — تنوع طبيعي وتاريخي فريد.</p>
+        </div>
+      </div>
+
+      <!-- المبادرات الوطنية: أيقونة تعاون وفريق عمل -->
+      <div class="card" style="display:flex; align-items:flex-start; gap:0.85rem;">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0; color:var(--south);">
+          <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+          <circle cx="9" cy="7" r="4"></circle>
+          <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+        </svg>
+        <div>
+          <strong style="font-size:1.15rem;">المبادرات الوطنية</strong>
+          <p style="margin-top:0.3rem;">لزيادة الإقبال على السياحة وتعزيز التعاون المحلي.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title">مقارنة الأقاليم السياحية</h2>
+    <div class="table-wrap" style="margin-bottom:2.5rem;">
       <table>
         <thead>
-          <tr><th>الإقليم</th><th>أبرز الوجهات</th><th>الطابع الغالب</th><th>المؤشر التقديري</th></tr>
+          <tr>
+            <th>الإقليم</th>
+            <th>أبرز الوجهات</th>
+            <th>الطابع الغالب</th>
+            <th>الموسمية</th>
+            <th>أفضل وقت للزيارة</th>
+            <th>نمط الزيارة (تقديري)</th>
+          </tr>
         </thead>
         <tbody>
-          <tr><td><span class="badge" style="background:var(--north-soft);color:var(--north);">الشمال</span></td><td>عجلون، جرش، إربد</td><td>طبيعة وآثار</td><td>مرتفع موسمياً</td></tr>
-          <tr><td><span class="badge" style="background:var(--central-soft);color:var(--text-main);">الوسط</span></td><td>عمّان، مادبا، البحر الميت</td><td>ثقافة واستجمام</td><td>مستقر طوال العام</td></tr>
-          <tr><td><span class="badge" style="background:var(--south-soft);color:var(--south);">الجنوب</span></td><td>البتراء، وادي رم، العقبة</td><td>صحراء وبحر</td><td>مرتفع دولياً</td></tr>
+          <tr>
+            <td><span class="badge" style="background:var(--north-soft);color:var(--north);">إقليم الشمال</span></td>
+            <td>عجلون، جرش، إربد، أم قيس</td>
+            <td>طبيعة، آثار، غابات</td>
+            <td>ربيعي ومستمر</td>
+            <td>مارس - مايو</td>
+            <td>موسمي نشط</td>
+          </tr>
+          <tr>
+            <td><span class="badge" style="background:var(--central-soft);color:var(--text-main);">إقليم الوسط</span></td>
+            <td>عمّان، مادبا، البحر الميت، البلقاء</td>
+            <td>ثقافة، تاريخ، استجمام</td>
+            <td>طوال العام</td>
+            <td>أكتوبر - أبريل</td>
+            <td>مستقر ومتوازن</td>
+          </tr>
+          <tr>
+            <td><span class="badge" style="background:var(--south-soft);color:var(--south);">إقليم الجنوب</span></td>
+            <td>البتراء، وادي رم، العقبة، الشوبك</td>
+            <td>عجائب تاريخية، صحراء وبحر</td>
+            <td>خريفي وشتوي</td>
+            <td>أكتوبر - أبريل</td>
+            <td>كثافة عالية دولياً</td>
+          </tr>
         </tbody>
       </table>
+      <p style="font-size:0.85rem; opacity:0.7; margin-top:0.5rem;">تصنيف إرشادي لأغراض العرض في المشروع وليس بيانات إحصائية رسمية.</p>
     </div>
- 
-    <h2 class="section-title">المبادرات وترميم الأماكن النائية</h2>
+
+    <h2 class="section-title">المبادرات وترميم الأماكن التراثية</h2>
     <div class="grid-3">
       <article class="card">
-        <span class="badge" style="background:#EAF2F8;color:var(--brand-blue);">مبادرة وطنية</span>
-        <h3>جواز السفر السياحي</h3>
-        <p>أختام رقمية عند زيارة الأقاليم الثلاثة لتحفيز إطالة الإقامة.</p>
+        <h3>جواز درب الأردن الموحّد</h3>
+        <p>بطاقة أو مسار رقمي يربط المواقع الأثرية والطبيعية ضمن تجربة تنقّل أسهل للزائر.</p>
       </article>
+
       <article class="card">
-        <span class="badge" style="background:#EAF2F8;color:var(--brand-blue);">مبادرة وطنية</span>
-        <h3>مسار المواصلات الموحد</h3>
-        <p>ربط عمّان بالمحافظات والمواقع النائية بمواعيد واضحة.</p>
+        <h3>إحياء القرى التراثية والمسارات المنسية</h3>
+        <p>تسليط الضوء على البلدات الأقل ازدحاماً ودعم الحرف والمبادرات المحلية فيها.</p>
       </article>
-      <article class="card region-south">
-        <span class="badge">ترميم ناءٍ</span>
-        <h3>إحياء موقع تراثي جنوبي</h3>
-        <p>نسبة الإنجاز/التبرعات التجريبية: 70%</p>
-        <div class="progress"><div style="width:70%;background:var(--south);"></div></div>
-        <a class="btn btn-outline" href="team.html#proposal-form">ساهم باقتراح</a>
+
+      <article class="card">
+        <h3>صون الحجارة والذاكرة (ترميم وقائي)</h3>
+        <p>إبراز جهود الحفاظ على المواقع الأثرية والبيوت القديمة مع احترام طابعها المعماري.</p>
+      </article>
+
+      <article class="card">
+        <h3>السياحة المسؤولة في المحميات والممرات</h3>
+        <p>تشجيع التخييم والمشي المنظّم وتقليل الأثر البيئي في المناطق الحساسة.</p>
+      </article>
+
+      <article class="card">
+        <h3>سرد المكان بالصوت والصورة</h3>
+        <p>لوحات تعريفية وتجارب رقمية قصيرة تشرح قصة الموقع قبل وبعد الزيارة.</p>
       </article>
     </div>
   </main>
- 
+
   <footer class="site-footer">
-    <div class="container footer-grid"><p>بوصلة الأردن — الأثر والمبادرات</p></div>
+    <div class="container footer-grid"><p>بوصلة الأردن — نبض الأردن: الأثر والإحصائيات</p></div>
   </footer>
 </body>
 </html>
+    
+      
