@@ -587,3 +587,13 @@ dl.faq-list dd {
     height: 70px;
   }
 }
+.section-header {
+  text-align: center;
+  margin-block-end: 2rem;
+}
+ 
+.section-subtitle {
+  color: #64748B;
+  font-size: 1.1rem;
+  margin-top: 0.4rem;
+}
