@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>المعرض | بوصلة الأردن</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="Webprojectstule.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="index.html">بوصلة الأردن</a>
+      <a class="brand" href="indexWebp.html">بوصلة الأردن</a>
       <nav aria-label="التنقل الرئيسي">
         <ul class="nav-list">
-          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="indexWebp.html">الرئيسية</a></li>
           <li><a href="destinations.html">الوجهات</a></li>
           <li><a href="planner.html">المخطط</a></li>
           <li><a class="active" href="gallery.html">المعرض</a></li>
@@ -23,27 +23,355 @@
       </nav>
     </div>
   </header>
- 
+
   <main class="section container">
-    <h1 class="section-title">معرض الصور</h1>
-    <div class="grid-3">
-      <figure class="card region-north">
-        <img src="assets/images/ajloun.jpg" alt="غابات عجلون">
-        <figcaption><span class="badge">الشمال</span> ضباب الصباح في عجلون.</figcaption>
+    <section class="gallery-hero">
+      <div>
+        <h1 class="section-title">معرض الصور</h1>
+        <p class="section-sub">تصفّحي لقطات متنوعة من شمال الأردن ووسطه وجنوبه، واضغطي على أي صورة لعرضها بالحجم الكامل.</p>
+      </div>
+      <div class="gallery-hero-actions">
+        <span id="gallery-count" class="badge"></span>
+        <button type="button" class="btn btn-outline" id="random-photo-btn">مفاجأة: صورة عشوائية</button>
+      </div>
+    </section>
+
+    <div class="controls-panel">
+      <div class="filters" aria-label="تصفية حسب الإقليم">
+        <button class="filter-btn active" type="button" data-gallery-region="all">كل الأقاليم</button>
+        <button class="filter-btn" type="button" data-gallery-region="north">الشمال</button>
+        <button class="filter-btn" type="button" data-gallery-region="central">الوسط</button>
+        <button class="filter-btn" type="button" data-gallery-region="south">الجنوب</button>
+      </div>
+
+      <div class="filters filters-scroll" aria-label="تصفية حسب الوجهة">
+        <button class="filter-btn active" type="button" data-gallery-place="all">كل الوجهات</button>
+        <button class="filter-btn" type="button" data-gallery-place="irbid">إربد</button>
+        <button class="filter-btn" type="button" data-gallery-place="ajloun">عجلون</button>
+        <button class="filter-btn" type="button" data-gallery-place="jerash">جرش</button>
+        <button class="filter-btn" type="button" data-gallery-place="mafraq">المفرق</button>
+        <button class="filter-btn" type="button" data-gallery-place="amman">عمّان</button>
+        <button class="filter-btn" type="button" data-gallery-place="balqa">البلقاء</button>
+        <button class="filter-btn" type="button" data-gallery-place="madaba">مادبا</button>
+        <button class="filter-btn" type="button" data-gallery-place="zarqa">الزرقاء</button>
+        <button class="filter-btn" type="button" data-gallery-place="petra">البتراء</button>
+        <button class="filter-btn" type="button" data-gallery-place="wadi-rum">وادي رم</button>
+        <button class="filter-btn" type="button" data-gallery-place="wadis">الأودية</button>
+        <button class="filter-btn" type="button" data-gallery-place="tafilah">الطفيلة</button>
+        <button class="filter-btn" type="button" data-gallery-place="aqaba">العقبة</button>
+        <button class="filter-btn" type="button" data-gallery-place="karak">الكرك</button>
+      </div>
+    </div>
+
+    <div class="gallery-grid" id="gallery-grid">
+      <!-- إقليم الشمال: إربد -->
+      <figure class="gallery-card region-north size-lg" data-region="north" data-place="irbid">
+        <img src="assets/images/Irbid-1.jpg" alt="تلال إربد الخضراء">
+        <figcaption><span class="badge">الشمال • إربد</span> تلال إربد الخضراء.</figcaption>
       </figure>
-      <figure class="card region-central">
-        <img src="assets/images/central-amman.jpg" alt="جبل القلعة">
-        <figcaption><span class="badge">الوسط</span> إطلالة حجرية في عمّان.</figcaption>
+      <figure class="gallery-card region-north size-sm" data-region="north" data-place="irbid">
+        <img src="assets/images/Irbid-2.jpg" alt="وادي ومرتفعات إربد">
+        <figcaption><span class="badge">الشمال • إربد</span> طبيعة وممرات إربد.</figcaption>
       </figure>
-      <figure class="card region-south">
-        <img src="assets/images/south-petra.jpg" alt="البتراء">
-        <figcaption><span class="badge">الجنوب</span> صخور البتراء الوردية.</figcaption>
+      <figure class="gallery-card region-north size-md" data-region="north" data-place="irbid">
+        <img src="assets/images/Irbid-3.jpg" alt="أم قيس في إربد">
+        <figcaption><span class="badge">الشمال • إربد</span> آثار أم قيس في إربد.</figcaption>
+      </figure>
+      <figure class="gallery-card region-north size-md" data-region="north" data-place="irbid">
+        <img src="assets/images/Irbid-4.jpg" alt="أعمدة أم قيس">
+        <figcaption><span class="badge">الشمال • إربد</span> أعمدة أثرية في أم قيس.</figcaption>
+      </figure>
+
+      <!-- إقليم الشمال: عجلون -->
+      <figure class="gallery-card region-north size-lg" data-region="north" data-place="ajloun">
+        <img src="assets/images/Ajloun-1.jpg" alt="قلعة عجلون">
+        <figcaption><span class="badge">الشمال • عجلون</span> قلعة عجلون الأيوبية.</figcaption>
+      </figure>
+      <figure class="gallery-card region-north size-sm" data-region="north" data-place="ajloun">
+        <img src="assets/images/Ajloun-2.jpg" alt="أسوار قلعة عجلون">
+        <figcaption><span class="badge">الشمال • عجلون</span> أسوار وأبراج قلعة عجلون.</figcaption>
+      </figure>
+      <figure class="gallery-card region-north size-md" data-region="north" data-place="ajloun">
+        <img src="assets/images/Ajloun-3.jpg" alt="أقواس داخل قلعة عجلون">
+        <figcaption><span class="badge">الشمال • عجلون</span> ممرات حجرية داخل قلعة عجلون.</figcaption>
+      </figure>
+      <figure class="gallery-card region-north size-md" data-region="north" data-place="ajloun">
+        <img src="assets/images/Ajloun-4.jpg" alt="برج قلعة عجلون">
+        <figcaption><span class="badge">الشمال • عجلون</span> إطلالة على برج قلعة عجلون.</figcaption>
+      </figure>
+      <figure class="gallery-card region-north size-sm" data-region="north" data-place="ajloun">
+        <img src="assets/images/Ajloun-5.jpg" alt="جبال وغابات عجلون">
+        <figcaption><span class="badge">الشمال • عجلون</span> جبال وغابات عجلون.</figcaption>
+      </figure>
+      <figure class="gallery-card region-north size-lg" data-region="north" data-place="ajloun">
+        <img src="assets/images/Ajloun-6.jpg" alt="مرتفعات عجلون">
+        <figcaption><span class="badge">الشمال • عجلون</span> إطلالة بانورامية على مرتفعات عجلون.</figcaption>
+      </figure>
+      <figure class="gallery-card region-north size-md" data-region="north" data-place="ajloun">
+        <img src="assets/images/Ajloun-7.jpg" alt="جدار قلعة عجلون">
+        <figcaption><span class="badge">الشمال • عجلون</span> تفاصيل حجرية في قلعة عجلون.</figcaption>
+      </figure>
+
+      <!-- إقليم الشمال: جرش -->
+      <figure class="gallery-card region-north size-lg" data-region="north" data-place="jerash">
+        <img src="assets/images/Jerash-1.jpg" alt="آثار جرش">
+        <figcaption><span class="badge">الشمال • جرش</span> مدينة جرش الأثرية.</figcaption>
+      </figure>
+      <figure class="gallery-card region-north size-sm" data-region="north" data-place="jerash">
+        <img src="assets/images/Jerash-2.jpg" alt="أعمدة جرش الرومانية">
+        <figcaption><span class="badge">الشمال • جرش</span> أعمدة وممرات جرش.</figcaption>
+      </figure>
+      <figure class="gallery-card region-north size-md" data-region="north" data-place="jerash">
+        <img src="assets/images/Jerash-3.jpg" alt="بوابة في جرش">
+        <figcaption><span class="badge">الشمال • جرش</span> تفاصيل أثرية في جرش.</figcaption>
+      </figure>
+      <figure class="gallery-card region-north size-md" data-region="north" data-place="jerash">
+        <img src="assets/images/jerash-mawa.jpg" alt="محمية المأوى">
+        <figcaption><span class="badge">الشمال • جرش</span> محمية المأوى للطبيعة والحياة البرية.</figcaption>
+      </figure>
+
+      <!-- إقليم الشمال: المفرق -->
+      <figure class="gallery-card region-north size-md" data-region="north" data-place="mafraq">
+        <img src="assets/images/AlMafraq-4.jpg" alt="أم الجمال في المفرق">
+        <figcaption><span class="badge">الشمال • المفرق</span> آثار أم الجمال البازلتية في المفرق.</figcaption>
+      </figure>
+
+      <!-- إقليم الوسط: عمّان -->
+      <figure class="gallery-card region-central size-lg" data-region="central" data-place="amman">
+        <img src="assets/images/Amman-1.jpg" alt="مدينة عمّان">
+        <figcaption><span class="badge">الوسط • عمّان</span> إطلالة بانورامية على عمّان.</figcaption>
+      </figure>
+      <figure class="gallery-card region-central size-sm" data-region="central" data-place="amman">
+        <img src="assets/images/Amman-2.jpg" alt="وسط مدينة عمّان">
+        <figcaption><span class="badge">الوسط • عمّان</span> أجواء المدينة في عمّان.</figcaption>
+      </figure>
+      <figure class="gallery-card region-central size-md" data-region="central" data-place="amman">
+        <img src="assets/images/Amman-3.jpg" alt="أحياء عمّان">
+        <figcaption><span class="badge">الوسط • عمّان</span> جبال وأحياء عمّان.</figcaption>
+      </figure>
+      <figure class="gallery-card region-central size-md" data-region="central" data-place="amman">
+        <img src="assets/images/Amman-4.jpg" alt="بيوت عمّان القديمة">
+        <figcaption><span class="badge">الوسط • عمّان</span> العمارة المتدرجة في عمّان.</figcaption>
+      </figure>
+      <figure class="gallery-card region-central size-sm" data-region="central" data-place="amman">
+        <img src="assets/images/Amman-5.jpg" alt="عمّان من الأعلى">
+        <figcaption><span class="badge">الوسط • عمّان</span> مشهد علوي لمدينة عمّان.</figcaption>
+      </figure>
+      <figure class="gallery-card region-central size-lg" data-region="central" data-place="amman">
+        <img src="assets/images/Amman-6.jpg" alt="عمّان ليلاً">
+        <figcaption><span class="badge">الوسط • عمّان</span> أضواء عمّان في المساء.</figcaption>
+      </figure>
+      <figure class="gallery-card region-central size-md" data-region="central" data-place="amman">
+        <img src="assets/images/Amman-7.jpg" alt="أدراج عمّان">
+        <figcaption><span class="badge">الوسط • عمّان</span> أدراج وأزقة عمّان.</figcaption>
+      </figure>
+      <figure class="gallery-card region-central size-sm" data-region="central" data-place="amman">
+        <img src="assets/images/Amman-8.jpg" alt="جبل القلعة في عمّان">
+        <figcaption><span class="badge">الوسط • عمّان</span> أعمدة جبل القلعة في عمّان.</figcaption>
+      </figure>
+      <figure class="gallery-card region-central size-md" data-region="central" data-place="amman">
+        <img src="assets/images/Amman-9.jpg" alt="معالم عمّان التاريخية">
+        <figcaption><span class="badge">الوسط • عمّان</span> آثار جبل القلعة في عمّان.</figcaption>
+      </figure>
+      <figure class="gallery-card region-central size-lg" data-region="central" data-place="amman">
+        <img src="assets/images/Amman-10.jpg" alt="قصر القلعة في عمّان">
+        <figcaption><span class="badge">الوسط • عمّان</span> إطلالة تاريخية من جبل القلعة.</figcaption>
+      </figure>
+
+      <!-- إقليم الوسط: البلقاء / السلط -->
+      <figure class="gallery-card region-central size-md" data-region="central" data-place="balqa">
+        <img src="assets/images/Al-Balqa-1.jpg" alt="مرتفعات البلقاء">
+        <figcaption><span class="badge">الوسط • البلقاء</span> طبيعة ومرتفعات البلقاء.</figcaption>
+      </figure>
+      <figure class="gallery-card region-central size-sm" data-region="central" data-place="balqa">
+        <img src="assets/images/Al-Balqa-2.jpg" alt="أودية البلقاء">
+        <figcaption><span class="badge">الوسط • البلقاء</span> منحدرات البلقاء الخضراء.</figcaption>
+      </figure>
+      <figure class="gallery-card region-central size-lg" data-region="central" data-place="balqa">
+        <img src="assets/images/Al-Balqa-3.jpg" alt="مدينة السلط التاريخية">
+        <figcaption><span class="badge">الوسط • البلقاء</span> مدينة السلط التاريخية.</figcaption>
+      </figure>
+
+      <!-- إقليم الوسط: مادبا وحمامات ماعين والبحر الميت -->
+      <figure class="gallery-card region-central size-sm" data-region="central" data-place="madaba">
+        <img src="assets/images/Madaba-1.jpg" alt="مادبا">
+        <figcaption><span class="badge">الوسط • مادبا</span> معالم مادبا التراثية.</figcaption>
+      </figure>
+      <figure class="gallery-card region-central size-lg" data-region="central" data-place="madaba">
+        <img src="assets/images/Madaba-2.jpg" alt="عمارة تراثية في مادبا">
+        <figcaption><span class="badge">الوسط • مادبا</span> عمارة وأقواس في مادبا.</figcaption>
+      </figure>
+      <figure class="gallery-card region-central size-md" data-region="central" data-place="madaba">
+        <img src="assets/images/Madaba-3.jpg" alt="آثار مادبا">
+        <figcaption><span class="badge">الوسط • مادبا</span> موقع أثري في مادبا.</figcaption>
+      </figure>
+      <figure class="gallery-card region-central size-sm" data-region="central" data-place="madaba">
+        <img src="assets/images/Madaba-4.jpg" alt="فسيفساء مادبا">
+        <figcaption><span class="badge">الوسط • مادبا</span> لوحات فسيفساء مادبا.</figcaption>
+      </figure>
+      <figure class="gallery-card region-central size-lg" data-region="central" data-place="madaba">
+        <img src="assets/images/ma-in-1.jpg" alt="شلالات حمامات ماعين">
+        <figcaption><span class="badge">الوسط • مادبا</span> شلالات حمامات ماعين.</figcaption>
+      </figure>
+      <figure class="gallery-card region-central size-md" data-region="central" data-place="madaba">
+        <img src="assets/images/ma-in-2.jpg" alt="حمامات ماعين">
+        <figcaption><span class="badge">الوسط • مادبا</span> المياه المعدنية في حمامات ماعين.</figcaption>
+      </figure>
+      <figure class="gallery-card region-central size-md" data-region="central" data-place="madaba">
+        <img src="assets/images/Dead Sea.jpg" alt="البحر الميت">
+        <figcaption><span class="badge">الوسط • البحر الميت</span> ساحل ومياه البحر الميت.</figcaption>
+      </figure>
+
+      <!-- إقليم الوسط: الزرقاء -->
+      <figure class="gallery-card region-central size-md" data-region="central" data-place="zarqa">
+        <img src="assets/images/Zarqa-1.jpg" alt="قلعة في الزرقاء">
+        <figcaption><span class="badge">الوسط • الزرقاء</span> معالم تاريخية في الزرقاء.</figcaption>
+      </figure>
+      <figure class="gallery-card region-central size-lg" data-region="central" data-place="zarqa">
+        <img src="assets/images/Zarqa-2.jpg" alt="آثار الزرقاء">
+        <figcaption><span class="badge">الوسط • الزرقاء</span> عمارة أثرية في الزرقاء.</figcaption>
+      </figure>
+
+      <!-- إقليم الجنوب: البتراء -->
+      <figure class="gallery-card region-south size-lg" data-region="south" data-place="petra">
+        <img src="assets/images/Petra-1.jpg" alt="خزنة البتراء">
+        <figcaption><span class="badge">الجنوب • البتراء</span> إطلالة علوية على خزنة البتراء.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-md" data-region="south" data-place="petra">
+        <img src="assets/images/Petra-2.jpg" alt="واجهة الخزنة في البتراء">
+        <figcaption><span class="badge">الجنوب • البتراء</span> واجهة الخزنة المنحوتة.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-sm" data-region="south" data-place="petra">
+        <img src="assets/images/Petra-3.jpg" alt="ممر السيق في البتراء">
+        <figcaption><span class="badge">الجنوب • البتراء</span> ممر السيق الصخري.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-lg" data-region="south" data-place="petra">
+        <img src="assets/images/Petra-4.jpg" alt="البتراء ليلاً">
+        <figcaption><span class="badge">الجنوب • البتراء</span> البتراء ليلاً بالشموع.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-md" data-region="south" data-place="petra">
+        <img src="assets/images/Petra-5.jpg" alt="السيق والخزنة في البتراء">
+        <figcaption><span class="badge">الجنوب • البتراء</span> إطلالة السيق على الخزنة.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-sm" data-region="south" data-place="petra">
+        <img src="assets/images/Petra-6.jpg" alt="صخور البتراء الوردية">
+        <figcaption><span class="badge">الجنوب • البتراء</span> ألوان الصخور الوردية في البتراء.</figcaption>
+      </figure>
+
+      <!-- إقليم الجنوب: وادي رم -->
+      <figure class="gallery-card region-south size-md" data-region="south" data-place="wadi-rum">
+        <img src="assets/images/WagiRum-1.jpg" alt="صحراء وادي رم">
+        <figcaption><span class="badge">الجنوب • وادي رم</span> جبال وصحراء وادي رم.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-sm" data-region="south" data-place="wadi-rum">
+        <img src="assets/images/WagiRum-2.jpg" alt="صخور وادي رم">
+        <figcaption><span class="badge">الجنوب • وادي رم</span> تكوينات صخرية في وادي رم.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-lg" data-region="south" data-place="wadi-rum">
+        <img src="assets/images/WagiRum-3.jpg" alt="وادي رم ليلاً">
+        <figcaption><span class="badge">الجنوب • وادي رم</span> تخييم وسماء وادي رم ليلاً.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-md" data-region="south" data-place="wadi-rum">
+        <img src="assets/images/WagiRum-4.jpg" alt="مخيمات وادي رم">
+        <figcaption><span class="badge">الجنوب • وادي رم</span> مسارات ومخيمات الصحراء.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-sm" data-region="south" data-place="wadi-rum">
+        <img src="assets/images/WagiRum-5.jpg" alt="كثبان وادي رم">
+        <figcaption><span class="badge">الجنوب • وادي رم</span> كثبان وادي رم.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-md" data-region="south" data-place="wadi-rum">
+        <img src="assets/images/WagiRum-6.jpg" alt="غروب في وادي رم">
+        <figcaption><span class="badge">الجنوب • وادي رم</span> إطلالة غروب في وادي رم.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-lg" data-region="south" data-place="wadi-rum">
+        <img src="assets/images/WagiRum-7.jpg" alt="رمال وادي رم الحمراء">
+        <figcaption><span class="badge">الجنوب • وادي رم</span> رمال وادي رم الحمراء.</figcaption>
+      </figure>
+
+      <!-- إقليم الجنوب: الأودية -->
+      <figure class="gallery-card region-south size-lg" data-region="south" data-place="wadis">
+        <img src="assets/images/Wadi Al Mujib.jpg" alt="وادي الموجب">
+        <figcaption><span class="badge">الجنوب • الأودية</span> مضائق ومياه وادي الموجب.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-md" data-region="south" data-place="wadis">
+        <img src="assets/images/Wadi Al Hasa.jpg" alt="وادي الحسا">
+        <figcaption><span class="badge">الجنوب • الأودية</span> مجرى وادي الحسا.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-sm" data-region="south" data-place="wadis">
+        <img src="assets/images/Wadi Al Hasa-1.jpg" alt="جبال وادي الحسا">
+        <figcaption><span class="badge">الجنوب • الأودية</span> منحدرات وادي الحسا.</figcaption>
+      </figure>
+
+      <!-- إقليم الجنوب: الطفيلة وضانا -->
+      <figure class="gallery-card region-south size-lg" data-region="south" data-place="tafilah">
+        <img src="assets/images/dana.jpg" alt="محمية ضانا">
+        <figcaption><span class="badge">الجنوب • الطفيلة</span> محمية ضانا للمحيط الحيوي.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-md" data-region="south" data-place="tafilah">
+        <img src="assets/images/Tafilah-1.jpg" alt="أزقة الطفيلة القديمة">
+        <figcaption><span class="badge">الجنوب • الطفيلة</span> زقاق حجري في الطفيلة.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-sm" data-region="south" data-place="tafilah">
+        <img src="assets/images/Tafilah-2.jpg" alt="بيوت الطفيلة الحجرية">
+        <figcaption><span class="badge">الجنوب • الطفيلة</span> بيوت وورود في الطفيلة.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-lg" data-region="south" data-place="tafilah">
+        <img src="assets/images/Tafilah Castel-3.jpg" alt="قلعة الطفيلة">
+        <figcaption><span class="badge">الجنوب • الطفيلة</span> قلعة الطفيلة.</figcaption>
+      </figure>
+
+      <!-- إقليم الجنوب: العقبة -->
+      <figure class="gallery-card region-south size-lg" data-region="south" data-place="aqaba">
+        <img src="assets/images/Aqaba-1.jpg" alt="شاطئ العقبة">
+        <figcaption><span class="badge">الجنوب • العقبة</span> ساحل العقبة.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-md" data-region="south" data-place="aqaba">
+        <img src="assets/images/Aqaba-2.jpg" alt="بحر العقبة">
+        <figcaption><span class="badge">الجنوب • العقبة</span> إطلالة بحرية في العقبة.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-sm" data-region="south" data-place="aqaba">
+        <img src="assets/images/Aqaba-3.jpg" alt="كورنيش العقبة">
+        <figcaption><span class="badge">الجنوب • العقبة</span> كورنيش العقبة.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-md" data-region="south" data-place="aqaba">
+        <img src="assets/images/Aqaba-4.jpg" alt="العقبة مساءً">
+        <figcaption><span class="badge">الجنوب • العقبة</span> العقبة مساءً.</figcaption>
+      </figure>
+
+      <!-- إقليم الجنوب: الكرك -->
+      <figure class="gallery-card region-south size-lg" data-region="south" data-place="karak">
+        <img src="assets/images/قلعة الكرك.jpg" alt="قلعة الكرك">
+        <figcaption><span class="badge">الجنوب • الكرك</span> قلعة الكرك التاريخية.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-md" data-region="south" data-place="karak">
+        <img src="assets/images/قلعة الكرك-2.jpg" alt="أسوار قلعة الكرك">
+        <figcaption><span class="badge">الجنوب • الكرك</span> أسوار قلعة الكرك.</figcaption>
+      </figure>
+      <figure class="gallery-card region-south size-sm" data-region="south" data-place="karak">
+        <img src="assets/images/قلعة الكرك-3.jpg" alt="أبراج قلعة الكرك">
+        <figcaption><span class="badge">الجنوب • الكرك</span> أبراج قلعة الكرك.</figcaption>
       </figure>
     </div>
   </main>
- 
+
+  <!-- نافذة تكبير الصور (Lightbox) -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="عرض الصورة بالحجم الكبير">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="إغلاق">×</button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="الصورة السابقة">‹</button>
+    <figure class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="الصورة التالية">›</button>
+  </div>
+
   <footer class="site-footer">
-    <div class="container footer-grid"><p>بوصلة الأردن — معرض الصور</p></div>
+    <div class="container footer-grid">
+      <p>بوصلة الأردن — معرض الصور</p>
+      <a href="planner.html" class="btn">خطط رحلتك</a>
+    </div>
   </footer>
+
+  <script src="WebJS.js"></script>
 </body>
 </html>
