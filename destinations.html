@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>الوجهات | بوصلة الأردن</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="Webprojectstule.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="index.html">بوصلة الأردن</a>
+      <a class="brand" href="indexWebp.html">بوصلة الأردن</a>
       <nav aria-label="التنقل الرئيسي">
         <ul class="nav-list">
-          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="indexWebp.html">الرئيسية</a></li>
           <li><a class="active" href="destinations.html">الوجهات</a></li>
           <li><a href="planner.html">المخطط</a></li>
           <li><a href="gallery.html">المعرض</a></li>
@@ -23,57 +23,206 @@
       </nav>
     </div>
   </header>
- 
+
   <main class="section container">
     <h1 class="section-title">الوجهات حسب الإقليم ونوع السياحة</h1>
-    <p class="section-sub">استخدمي الفلترين معاً لتخصيص النتائج.</p>
- 
-    <div class="filters">
-      <button class="filter-btn active" data-filter-region="all">كل الأقاليم</button>
-      <button class="filter-btn" data-filter-region="north">الشمال</button>
-      <button class="filter-btn" data-filter-region="central">الوسط</button>
-      <button class="filter-btn" data-filter-region="south">الجنوب</button>
+    <p class="section-sub">استخدمي الفلترين معاً لتخصيص النتائج حسب الإقليم ونوع التجربة.</p>
+    
+    <div class="controls-panel">
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input
+          type="search"
+          id="destination-search"
+          class="search-input"
+          placeholder="ابحثي باسم المحافظة أو الموقع (مثلاً: إربد، البلقاء، ماعين، ضانا)..."
+          aria-label="البحث في الوجهات"
+        >
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter-region="all">كل الأقاليم</button>
+        <button class="filter-btn" data-filter-region="north">الشمال</button>
+        <button class="filter-btn" data-filter-region="central">الوسط</button>
+        <button class="filter-btn" data-filter-region="south">الجنوب</button>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter-type="all">كل الأنواع</button>
+        <button class="filter-btn" data-filter-type="nature">طبيعة</button>
+        <button class="filter-btn" data-filter-type="heritage">آثار وتراث</button>
+        <button class="filter-btn" data-filter-type="desert">صحراء ومغامرات</button>
+        <button class="filter-btn" data-filter-type="wellness">استجمام وعلاجية</button>
+        <button class="filter-btn" data-filter-type="sea">بحرية</button>
+      </div>
     </div>
- 
-    <div class="filters">
-      <button class="filter-btn active" data-filter-type="all">كل الأنواع</button>
-      <button class="filter-btn" data-filter-type="nature">طبيعة</button>
-      <button class="filter-btn" data-filter-type="heritage">آثار وتراث</button>
-      <button class="filter-btn" data-filter-type="desert">صحراء ومغامرات</button>
-      <button class="filter-btn" data-filter-type="wellness">استجمام</button>
-      <button class="filter-btn" data-filter-type="sea">بحرية</button>
-    </div>
- 
+
     <div class="grid-3">
-      <article class="card region-north" data-region="north" data-type="nature,heritage">
-        <img src="assets/images/ajloun.jpg" alt="عجلون">
-        <span class="badge">الشمال • طبيعة وتراث</span>
-        <h3>عجلون وجرش</h3>
-        <ul><li>محميات وغابات</li><li>مدرجات رومانية</li></ul>
+      <!-- إقليم الشمال -->
+      <article class="card region-north" data-region="north" data-type="heritage">
+        <img src="assets/images/Irbid-3.jpg" alt="أم قيس في إربد">
+        <span class="badge">الشمال • إربد • آثار وتراث</span>
+        <h3>أم قيس (جدارا)</h3>
+        <ul><li>إطلالات تاريخية وأعمدة رومانية</li><li>مسارات تراثية في شمال إربد</li></ul>
       </article>
- 
-      <article class="card region-central" data-region="central" data-type="heritage,wellness">
-        <img src="assets/images/amman-madaba.jpg" alt="عمّان ومادبا">
-        <span class="badge">الوسط • ثقافة واستجمام</span>
-        <h3>عمّان، مادبا والبحر الميت</h3>
-        <ul><li>أسواق تاريخية</li><li>سياحة علاجية</li></ul>
+
+      <article class="card region-north" data-region="north" data-type="nature">
+        <img src="assets/images/Irbid-2.jpg" alt="وادي أم النمل في إربد">
+        <span class="badge">الشمال • إربد • طبيعة</span>
+        <h3>وادي أم النمل</h3>
+        <ul><li>أشجار بلوط وزيتون وكهوف طبيعية</li><li>مناسب للنزهات والمشي</li></ul>
       </article>
- 
-      <article class="card region-south" data-region="south" data-type="heritage,desert,sea">
-        <img src="assets/images/petra-rum.jpg" alt="البتراء ووادي رم">
-        <span class="badge">الجنوب • آثار وصحراء وبحر</span>
-        <h3>البتراء، وادي رم والعقبة</h3>
-        <ul><li>المدينة الوردية</li><li>تخييم وغوص</li></ul>
+
+      <article class="card region-north" data-region="north" data-type="heritage">
+        <img src="assets/images/Ajloun-1.jpg" alt="قلعة عجلون">
+        <span class="badge">الشمال • عجلون • آثار وتراث</span>
+        <h3>قلعة عجلون</h3>
+        <ul><li>قلعة صلاح الدين الأيوبي</li><li>إطلالة بانورامية على جبال عجلون</li></ul>
+      </article>
+
+      <article class="card region-north" data-region="north" data-type="wellness">
+        <img src="assets/images/Ajloun-6.jpg" alt="مرتفعات وغابات عجلون">
+        <span class="badge">الشمال • عجلون • استجمام</span>
+        <h3>مرتفعات عجلون والهدوء الريفي</h3>
+        <ul><li>جلسات استرخاء وسط الطبيعة</li><li>استراحات عائلية بعيداً عن الزحام</li></ul>
+      </article>
+
+      <article class="card region-north" data-region="north" data-type="heritage">
+        <img src="assets/images/Jerash-1.jpg" alt="مدينة جرش الأثرية">
+        <span class="badge">الشمال • جرش • آثار وتراث</span>
+        <h3>مدينة جرش الأثرية</h3>
+        <ul><li>ساحة الأعمدة والمدرجات</li><li>معالم رومانية محفوظة بعناية</li></ul>
+      </article>
+
+      <article class="card region-north" data-region="north" data-type="nature">
+        <img src="assets/images/jerash-mawa.jpg" alt="محمية المأوى">
+        <span class="badge">الشمال • جرش • طبيعة</span>
+        <h3>محمية المأوى</h3>
+        <ul><li>رعاية الحياة البرية والحيوانات</li><li>مساحات خضراء وممرات هادئة</li></ul>
+      </article>
+
+      <article class="card region-north" data-region="north" data-type="heritage">
+        <img src="assets/images/AlMafraq-4.jpg" alt="أم الجمال في المفرق">
+        <span class="badge">الشمال • المفرق • آثار وتراث</span>
+        <h3>أم الجمال</h3>
+        <ul><li>مدينة بازلتية تاريخية</li><li>تراث معماري مميز في المفرق</li></ul>
+      </article>
+
+      <!-- إقليم الوسط -->
+      <article class="card region-central" data-region="central" data-type="wellness">
+        <img src="assets/images/Amman-1.jpg" alt="عمّان">
+        <span class="badge">الوسط • عمّان • استجمام</span>
+        <h3>عمّان</h3>
+        <ul><li>حدائق ومقاهٍ ومراكز ترفيه وتسوق</li><li>وجهة رئيسية للراحة والفعاليات</li></ul>
+      </article>
+
+      <article class="card region-central" data-region="central" data-type="heritage">
+        <img src="assets/images/Amman-8.jpg" alt="جبل القلعة في عمّان">
+        <span class="badge">الوسط • عمّان • آثار وتراث</span>
+        <h3>جبل القلعة والوسط التاريخي</h3>
+        <ul><li>معالم قديمة وإطلالات على المدينة</li><li>أسواق شعبية وثقافة محلية</li></ul>
+      </article>
+
+      <article class="card region-central" data-region="central" data-type="heritage">
+        <img src="assets/images/Al-Balqa-3.jpg" alt="مدينة السلط التاريخية في البلقاء">
+        <span class="badge">الوسط • البلقاء • آثار وتراث</span>
+        <h3>مدينة السلط التاريخية</h3>
+        <ul><li>عمارة صفراء تقليدية وأزقة عتيقة</li><li>تراث حضاري في قلب البلقاء</li></ul>
+      </article>
+
+      <article class="card region-central" data-region="central" data-type="nature">
+        <img src="assets/images/Al-Balqa-2.jpg" alt="مرتفعات البلقاء">
+        <span class="badge">الوسط • البلقاء • طبيعة</span>
+        <h3>مرتفعات البلقاء وأوديتها</h3>
+        <ul><li>منحدرات خضراء ومطلات طبيعية</li><li>مناسبة للنزهات القصيرة</li></ul>
+      </article>
+
+      <article class="card region-central" data-region="central" data-type="heritage">
+        <img src="assets/images/Madaba-4.jpg" alt="فسيفساء مادبا">
+        <span class="badge">الوسط • مادبا • آثار وتراث</span>
+        <h3>مادبا (مدينة الفسيفساء)</h3>
+        <ul><li>خريطة مادبا التاريخية</li><li>كنائس وأزقة تراثية</li></ul>
+      </article>
+
+      <article class="card region-central" data-region="central" data-type="wellness">
+        <img src="assets/images/ma-in-1.jpg" alt="حمامات ماعين">
+        <span class="badge">الوسط • مادبا • استجمام علاجي</span>
+        <h3>حمامات ماعين</h3>
+        <ul><li>شلالات ومياه معدنية ساخنة</li><li>سياحة علاجية واسترخاء</li></ul>
+      </article>
+
+      <article class="card region-central" data-region="central" data-type="wellness">
+        <img src="assets/images/Dead Sea.jpg" alt="البحر الميت">
+        <span class="badge">الوسط والجنوب • مادبا والكرك • استجمام علاجي</span>
+        <h3>البحر الميت</h3>
+        <ul><li>طفو علاجي وطين معدني</li><li>يربط بين شواطئ مادبا والكرك</li></ul>
+      </article>
+
+      <!-- إقليم الجنوب -->
+      <article class="card region-south" data-region="south" data-type="heritage">
+        <img src="assets/images/Petra-1.jpg" alt="خزنة البتراء">
+        <span class="badge">الجنوب • معان • آثار وتراث</span>
+        <h3>البتراء</h3>
+        <ul><li>المدينة الوردية والسيق والخزنة</li><li>إرث نبطي عالمي</li></ul>
+      </article>
+
+      <article class="card region-south" data-region="south" data-type="desert">
+        <img src="assets/images/WagiRum-7.jpg" alt="صحراء وادي رم">
+        <span class="badge">الجنوب • العقبة • صحراء ومغامرات</span>
+        <h3>وادي رم</h3>
+        <ul><li>تخييم صحراوي ومغامرات الجيب</li><li>سماء صافية وكثبان رملية</li></ul>
+      </article>
+
+      <article class="card region-south" data-region="south" data-type="nature">
+        <img src="assets/images/Wadi Al Mujib.jpg" alt="وادي الموجب">
+        <span class="badge">الجنوب • الكرك والطفيلة • طبيعة</span>
+        <h3>الأودية الجنوبية (وادي الحسا والموجب)</h3>
+        <ul><li>مضائق صخرية ومجاري مياه</li><li>مسارات مغامرة في جنوب المملكة</li></ul>
+      </article>
+
+      <article class="card region-south" data-region="south" data-type="nature">
+        <img src="assets/images/dana.jpg" alt="محمية ضانا">
+        <span class="badge">الجنوب • الطفيلة • طبيعة</span>
+        <h3>محمية ضانا للمحيط الحيوي</h3>
+        <ul><li>منحدرات وتنوع بيئي نادر</li><li>أجمل مسارات المشي في الجنوب</li></ul>
+      </article>
+
+      <article class="card region-south" data-region="south" data-type="heritage">
+        <img src="assets/images/Tafilah Castel-3.jpg" alt="قلعة الطفيلة">
+        <span class="badge">الجنوب • الطفيلة • آثار وتراث</span>
+        <h3>الطفيلة القديمة وقلعة السلع</h3>
+        <ul><li>تاريخ محلي وبيوت حجرية</li><li>إطلالات جبلية مميزة</li></ul>
+      </article>
+
+      <article class="card region-south" data-region="south" data-type="sea">
+        <img src="assets/images/Aqaba-1.jpg" alt="شاطئ العقبة">
+        <span class="badge">الجنوب • العقبة • بحرية</span>
+        <h3>شواطئ العقبة والغوص</h3>
+        <ul><li>المنفذ البحري الوحيد للأردن</li><li>شعاب مرجانية ورياضات بحرية</li></ul>
+      </article>
+
+      <article class="card region-south" data-region="south" data-type="heritage">
+        <img src="assets/images/Aqaba-4.jpg" alt="تراث العقبة">
+        <span class="badge">الجنوب • العقبة • آثار وتراث</span>
+        <h3>قلعة العقبة والفعاليات الساحلية</h3>
+        <ul><li>إرث بحري وتاريخي</li><li>مهرجانات وأنشطة ثقافية</li></ul>
+      </article>
+
+      <article class="card region-south" data-region="south" data-type="heritage">
+        <img src="assets/images/قلعة الكرك.jpg" alt="قلعة الكرك">
+        <span class="badge">الجنوب • الكرك • آثار وتراث</span>
+        <h3>قلعة الكرك</h3>
+        <ul><li>حصن تاريخي يطل على الأودية</li><li>محطة تراثية في جنوب المملكة</li></ul>
       </article>
     </div>
   </main>
- 
+
   <footer class="site-footer">
     <div class="container footer-grid">
       <p>بوصلة الأردن — دليل الوجهات</p>
       <a class="btn" href="planner.html">خطط رحلتك</a>
     </div>
   </footer>
-  <script src="js/app.js"></script>
+  <script src="WebJS.js"></script>
 </body>
 </html>
