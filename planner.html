@@ -1,262 +1,300 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>مخطط الرحلات | بوصلة الأردن</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
 
-    <!-- Header -->
+    <!-- ================= الهيدر ================= -->
     <header class="site-header">
         <div class="container nav-wrap">
 
-            <a class="brand" href="index.html">بوصلة الأردن</a>
+            <a class="brand" href="indexWebp.html">
+                بوصلة الأردن
+            </a>
 
-            <nav aria-label="التنقل الرئيسي">
+            <nav>
                 <ul class="nav-list">
                     <li><a href="index.html">الرئيسية</a></li>
                     <li><a href="destinations.html">الوجهات</a></li>
-                    <li><a class="active" href="planner.html">المخطط</a></li>
-                    <li><a href="gallery.html">المعرض</a></li>
-                    <li><a href="faq.html">الأسئلة</a></li>
+                    <li><a href="planner.html"class="active" >المخطط </a></li>
+                    <li><a href="gallery.html">المعرض </a></li>
                     <li><a href="about.html">الأثر والإحصائيات</a></li>
-                    <li><a href="team.html">الفريق والمقترحات</a></li>
-                </ul>
+                    <li><a href="faq.html">الفريق والمقترحات</a></li>
+                                    </ul>
             </nav>
 
         </div>
     </header>
 
 
-    <!-- Main -->
-    <main class="section container">
+    <!-- ================= المحتوى الرئيسي ================= -->
+    <main>
 
-        <h1 class="section-title"
-        style="text-align: center;"  
->مخطط الرحلات التفاعلي</h1>
+        <section class="section">
+            <div class="container">
 
-        <p class="section-sub">
-            اختار الإقليم والمدة ونوع السياحة لتصميم رحلتك واكتشاف جمال الأردن.
-        </p>
+                <div class="section-header">
+                    <h1 class="section-title">مخطط الرحلات التفاعلي</h1>
 
-
-        <form id="planner-form" class="card">
-
-            <!-- Region and Days -->
-            <div class="form-grid">
-
-                <div class="field">
-                    <label for="region">الإقليم</label>
-
-                    <select id="region" name="region" required>
-                        <option value="">اختار الإقليم</option>
-                        <option value="الشمال">الشمال</option>
-                        <option value="الوسط">الوسط</option>
-                        <option value="الجنوب">الجنوب</option>
-                    </select>
+                    <p class="section-subtitle">
+                        خطط الى رحلتك القادمة في الأردن واختار التفاصيل
+                        التي تناسب اهتماماتك وميزانيتك.
+                    </p>
                 </div>
 
 
-                <div class="field">
-                    <label for="days">عدد الأيام</label>
+                <!-- ================= نموذج التخطيط ================= -->
+                <form id="planner-form">
 
-                    <input
-                        id="days"
-                        name="days"
-                        type="number"
-                        min="1"
-                        max="30"
-                        value="3"
-                        required>
-                </div>
+                    <!-- المنطقة -->
+                    <div class="field">
+                        <label for="region">اختار المنطقة:</label>
+
+                        <select id="region" name="region" required>
+                            <option value="الشمال">الشمال</option>
+                            <option value="الوسط">الوسط</option>
+                            <option value="الجنوب">الجنوب</option>
+                        </select>
+                    </div>
+
+
+                    <!-- عدد الأيام -->
+                    <div class="field">
+                        <label for="days">عدد أيام الرحلة:</label>
+
+                        <input
+                            type="number"
+                            id="days"
+                            name="days"
+                            min="1"
+                            max="30"
+                            placeholder="أدخل عدد الأيام"
+                            required
+                        >
+                    </div>
+
+
+                    <!-- تاريخ الرحلة -->
+                    <div class="field">
+                        <label for="start-date">تاريخ بداية الرحلة:</label>
+
+                        <input
+                            type="date"
+                            id="start-date"
+                            name="startDate"
+                            required
+                        >
+                    </div>
+
+
+                    <!-- وقت الانطلاق -->
+                    <div class="field">
+                        <label for="departure-period">وقت الانطلاق:</label>
+
+                        <select
+                            id="departure-period"
+                            name="departurePeriod"
+                            required
+                        >
+                            <option value="">-- اختار وقت الانطلاق --</option>
+                            <option value="AM">صباحاً</option>
+                            <option value="PM">مساءً</option>
+                        </select>
+                    </div>
+
+
+                    <!-- ================= الميزانية ================= -->
+                    <section class="budget-section">
+
+                        <h2>الميزانية المناسبة</h2>
+
+                        <p>
+                            اختار مستوى الميزانية الذي يناسب رحلتك:
+                        </p>
+
+                        <div class="budget-options">
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="budget"
+                                    value="موفرة"
+                                    required
+                                >
+                                ميزانية موفرة
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="budget"
+                                    value="متكاملة"
+                                >
+                                ميزانية متوسطة
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="budget"
+                                    value="مميزة"
+                                >
+                                ميزانية مميزة
+                            </label>
+
+                        </div>
+
+                        <!-- تظهر تفاصيل الميزانية حسب الاختيار -->
+                        <div id="budget-details" class="budget-details"></div>
+
+                    </section>
+
+
+                    <!-- ================= نوع السياحة ================= -->
+                    <section class="tourism-section">
+
+                        <h2>نوع السياحة</h2>
+
+                        <p>
+                            اختار نوع السياحة الذي يناسب اهتماماتك:
+                            يمكنك اختيار أكثر من نوع.
+                        </p>
+
+
+                        <div class="tourism-grid">
+
+
+                            <!-- محميات وطبيعة -->
+                            <label class="tourism-option">
+
+                                <input
+                                    type="checkbox"
+                                    name="types"
+                                    value="محميات وطبيعة"
+                                >
+
+                                <img
+                                    src="https://petra.gov.jo/upload/1652986475547.jpg"
+                                    alt="محمية غابات عجلون"
+                                    onerror="this.onerror=null; this.src='https://i0.wp.com/www.touristjordan.com/wp-content/uploads/2019/02/Ajloun-Forest-Reserve.jpg?resize=960%2C639&ssl=1';"
+                                >
+
+                                <span>محميات وطبيعة</span>
+
+                                <p>
+                                    استمتع بجمال الطبيعة الأردنية والغابات
+                                    والمحميات الطبيعية، واكتشف المسارات
+                                    الخضراء والأجواء الهادئة.
+                                </p>
+
+                            </label>
+
+
+                            <!-- رحلة عبر التاريخ -->
+                            <label class="tourism-option">
+
+                                <input
+                                    type="checkbox"
+                                    name="types"
+                                    value="رحلة عبر التاريخ"
+                                >
+
+                                <img
+                                    src="https://upload.wikimedia.org/wikipedia/commons/4/40/Al-Khazneh_%28The_Treasury%29_2%2C_Petra%2C_Jordan.jpg"
+                                    alt="الخزنة في مدينة البتراء"
+                                >
+
+                                <span>رحلة عبر التاريخ</span>
+
+                                <p>
+                                    اكتشف المواقع الأثرية والحضارات القديمة،
+                                    وتعرّف على تاريخ الأردن من خلال معالمه
+                                    التاريخية المميزة.
+                                </p>
+
+                            </label>
+
+
+                            <!-- استكشاف وسفاري -->
+                            <label class="tourism-option">
+
+                                <input
+                                    type="checkbox"
+                                    name="types"
+                                    value="استكشاف وسفاري"
+                                >
+
+                                <img
+                                    src="https://cdn.audleytravel.com/3625/2589/79/7991587-wadi-rum-jordan.jpg"
+                                    alt="صحراء وادي رم"
+                                >
+
+                                <span>استكشاف وسفاري</span>
+
+                                <p>
+                                    عش تجربة استكشاف الصحراء والمناظر
+                                    الطبيعية في وادي رم، واستمتع بالمغامرات
+                                    والأنشطة الخارجية.
+                                </p>
+
+                            </label>
+
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- ================= زر إنشاء الخطة ================= -->
+                    <div class="planner-submit">
+
+                        <button type="submit" class="btn">
+                            أنشئ خطتي
+                        </button>
+
+                    </div>
+
+                </form>
+
+
+                <!-- ================= نتيجة المخطط ================= -->
+                <section
+                    id="planner-output"
+                    class="planner-output"
+                    aria-live="polite"
+                ></section>
+
 
             </div>
-
-
-            <!-- Date and Time -->
-            <div class="form-grid">
-
-                <div class="field">
-                    <label for="start-date">تاريخ بداية الرحلة</label>
-
-                    <input
-                        id="start-date"
-                        name="startDate"
-                        type="date"
-                        required>
-                </div>
-
-
-                <div class="field">
-                    <label for="departure-period">فترة الانطلاق</label>
-
-                    <select
-                        id="departure-period"
-                        name="departurePeriod"
-                        required>
-
-                        <option value="">اختار وقت الانطلاق</option>
-                        <option value="AM - صباحاً">AM - صباحاً</option>
-                        <option value="PM - مساءً">PM - مساءً</option>
-
-                    </select>
-                </div>
-
-            </div>
-
-
-            <!-- Budget -->
-            <fieldset class="field budget-field">
-
-                <legend>الميزانية التقديرية</legend>
-
-                <div class="budget-options">
-
-                    <label>
-                        <input
-                            type="radio"
-                            name="budget"
-                            value="موفرة"
-                            required>
-                        موفرة
-                    </label>
-
-
-                    <label>
-                        <input
-                            type="radio"
-                            name="budget"
-                            value="متكاملة">
-                        متكاملة
-                    </label>
-
-
-                    <label>
-                        <input
-                            type="radio"
-                            name="budget"
-                            value="مميزة">
-                        مميزة
-                    </label>
-
-                </div>
-
-                <!-- Dynamic budget details -->
-                <div id="budget-details" class="budget-details">
-
-                    <p>اختار الفئة لعرض مميزاتها.</p>
-
-                </div>
-
-            </fieldset>
-
-
-            <!-- Tourism Types -->
-            <!-- Tourism Types -->
-<section class="tourism-section">
-
-    <h2>نوع السياحة</h2>
-
-    <p>اختار نوع السياحة الذي يناسب رحلتك:</p>
-
-    <div class="tourism-grid">
-
-        <!-- Ajloun -->
-        <label class="tourism-option">
-
-            <input
-                type="checkbox"
-                name="types"
-                value="محميات وطبيعة">
-
-            <span>محميات وطبيعة</span>
-
-           <img
-    src="https://petra.gov.jo/upload/1652986475547.jpg"
-    alt="محمية غابات عجلون"
-    onerror="this.onerror=null; this.src='https://i0.wp.com/www.touristjordan.com/wp-content/uploads/2019/02/Ajloun-Forest-Reserve.jpg?resize=960%2C639&ssl=1';"
->
-        </label>
-
-
-        <!-- Petra -->
-        <label class="tourism-option">
-
-            <input
-                type="checkbox"
-                name="types"
-                value="رحلة عبر التاريخ">
-
-            <span>رحلة عبر التاريخ</span>
-
-            <img
-                src="https://upload.wikimedia.org/wikipedia/commons/4/40/Al-Khazneh_%28The_Treasury%29_2%2C_Petra%2C_Jordan.jpg"
-                alt="آثار البتراء">
-
-        </label>
-
-
-        <!-- Wadi Rum -->
-        <label class="tourism-option">
-
-            <input
-                type="checkbox"
-                name="types"
-                value="استكشاف وسفاري">
-
-            <span>استكشاف وسفاري</span>
-
-            <img
-                src="https://cdn.audleytravel.com/3625/2589/79/7991587-wadi-rum-jordan.jpg"
-                alt="وادي رم">
-
-        </label>
-
-    </div>
-
-</section>
-
-            <!-- Submit -->
-            <button class="btn" type="submit">
-                أنشئ خطتي
-            </button>
-
-        </form>
-
-
-        <!-- Plan Result -->
-        <section
-            id="planner-output"
-            class="section"
-            aria-live="polite">
         </section>
 
     </main>
 
 
-    <!-- Footer -->
+    <!-- ================= الفوتر ================= -->
     <footer class="site-footer">
 
         <div class="container footer-grid">
 
-            <p>بوصلة الأردن — مخطط الرحلات</p>
+            <div>
+                <strong>بوصلة الأردن — دليل الوجهات</strong>
 
-            <a href="about.html">
-                تعرّف على جواز السفر السياحي
-            </a>
+                            </div>
 
-        </div>
+                    </div>
 
     </footer>
 
 
-    <script src="app.js"></script>
+    <!-- ملف JavaScript -->
+    <script src="./app.js"></script>
 
 </body>
 </html>
